@@ -7,7 +7,7 @@
 
 **feat** - A new feature <br>
 **fix** - A bug fix <br>
-**docs **- Changes in documentation <br>
+**docs**- Changes in documentation <br>
 **style** - Style changes, formatting, missing semicolons or whitespaces <br>
 **refactor** - Code changes that neither fixes a bug or adds a new feature <br>
 **perf** - Changes that improve performance <br>
